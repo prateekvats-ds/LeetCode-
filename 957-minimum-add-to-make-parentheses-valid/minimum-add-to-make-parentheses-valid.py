@@ -9,4 +9,6 @@ class Solution:
                     clo-=1
                 else:
                     op+=1
+                    
         return op+clo
+        
